@@ -194,4 +194,5 @@ else:
     st.info("Please upload both the Image Data file (.mat) and Ground Truth file (.mat) in the sidebar to begin.")
     st.markdown("### Example Dataset Links:")
     st.markdown("- [Indian_pines_gt.mat](https://drive.google.com/file/d/1-sz2um6EvOtZIu50Y_D5wyCEQqcFFfvZ/view?usp=sharing)")
-    st.markdown("- [Indian_pines_corrected_.mat](https://drive.google.com/file/d/137zF6UyIHY0C_8EyI-XsztRVAU7032ZK/view?usp=sharing)")
+
+    st.markdown("- [Indian_pines_corrected_DataFile_.mat](https://drive.google.com/file/d/137zF6UyIHY0C_8EyI-XsztRVAU7032ZK/view?usp=sharing)")

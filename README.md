@@ -2,9 +2,7 @@
 
 A **Streamlit-based Web Application** for analyzing and classifying Hyperspectral Imaging (HSI) datasets. This tool applies machine learning techniques to identify land cover types from high-dimensional spectral data (e.g., Indian Pines dataset).
 
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=Streamlit&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3.8%2B-blue?style=for-the-badge&logo=python&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+Live here: https://hyperspectral-image-analysis-dashboard.streamlit.app/
 
 ## 📖 Overview
 

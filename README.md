@@ -18,9 +18,9 @@ by <a href="https://ibtidaatech.com">Ibtidaa Tech</a> — <i>From Beginning to I
 AgriSpectra turns hyperspectral images (100–200+ spectral bands) into crop maps, vegetation-health
 indicators and land-cover statistics. It is a free, open Streamlit web app for students, researchers and
 agri-planners, and the next version of the
-[Hyperspectral Image Analysis Dashboard](https://hyperspectral-image-analysis-dashboard.streamlit.app/).
+Hyperspectral Image Analysis Dashboard (PCA + KNN/SVM, 69% on Indian Pines).
 
-**Live app:** `https://agrispectra.streamlit.app` *(set this subdomain when you deploy — see below)*
+**Live app:** [agrispectra.streamlit.app](https://agrispectra.streamlit.app/)
 
 ![Spectral explorer](assets/screenshots/explore.png)
 

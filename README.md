@@ -127,3 +127,8 @@ location access, the coordinates are sent only to Open-Meteo (weather) and BigDa
 
 Built by **Khurram Rashid** under **Ibtidaa Tech**, an MSME (Udyam) registered startup.
 Contact: [ibtidaatech@gmail.com](mailto:ibtidaatech@gmail.com) · [ibtidaatech.com](https://ibtidaatech.com)
+
+## Licence
+
+© 2026 Ibtidaa Tech. All rights reserved. The code is here to read. To use, copy or change it, ask ibtidaatech@gmail.com
+first. Parts made by others keep their own licences. See [LICENSE](LICENSE).
